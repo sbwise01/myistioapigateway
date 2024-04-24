@@ -56,7 +56,7 @@ provider "aws" {
 variable "tags" {
   type = map(string)
   default = {
-    CostCenter = "brad@foghornconsulting.com"
+    CostCenter = "brad@bradandmarsha.com"
   }
 }
 
