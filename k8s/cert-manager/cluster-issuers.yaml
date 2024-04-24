@@ -8,9 +8,9 @@ spec:
     solvers:
     - dns01:
         route53:
-          hostedZoneID: Z053764434XJBEZ2YSJU3
+          hostedZoneID: Z00924033AUP70YOYWUX7
           region: us-east-1
-    email: brad@foghornconsulting.com
+    email: brad@bradandmarsha.com
     privateKeySecretRef:
       name: letsencrypt-prod
     server: https://acme-v02.api.letsencrypt.org/directory
